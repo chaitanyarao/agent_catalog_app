@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" role="img" aria-labelledby="title desc">
+  <title id="title">Cummins</title>
+  <desc id="desc">Cummins logo mark</desc>
+  <path
+    fill="#111111"
+    fill-rule="evenodd"
+    d="M85 8
+       C50 8 20 36 20 67
+       C20 88 35 96 53 96
+       H111
+       V67
+       H77
+       C68 67 61 60 61 51
+       C61 42 68 35 77 35
+       H111
+       V8
+       Z
+       M85 28
+       H91
+       V15
+       H85
+       C58 15 35 38 35 67
+       C35 79 43 89 54 89
+       H91
+       V76
+       H77
+       C58 76 43 61 43 42
+       C43 34 46 27 52 22
+       C61 15 72 28 85 28
+       Z"
+  />
+  <g transform="translate(18 38) rotate(-28)">
+    <rect x="0" y="0" width="73" height="18" rx="3" fill="#111111" />
+    <text
+      x="36.5"
+      y="12.8"
+      text-anchor="middle"
+      font-family="Helvetica, Arial, sans-serif"
+      font-size="15.5"
+      font-weight="700"
+      fill="#ffffff"
+    >
+      Cummins
+    </text>
+  </g>
+  <text
+    x="109"
+    y="92"
+    font-family="Helvetica, Arial, sans-serif"
+    font-size="7"
+    font-weight="700"
+    fill="#111111"
+  >
+    (R)
+  </text>
+</svg>

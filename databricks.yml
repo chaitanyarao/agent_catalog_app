@@ -1,0 +1,43 @@
+bundle:
+  name: agent-catalog-portal
+
+sync:
+  exclude:
+    - "tools/**"
+    - ".databricks/**"
+    - "__pycache__/**"
+    - "*.pyc"
+
+variables:
+  app_name:
+    description: Databricks App name for the Agent Catalog Portal.
+    default: agent-catalog-portal
+  postgres_branch:
+    description: Full Lakebase Postgres branch resource name for the portal database.
+    default: projects/agentscatalog/branches/production
+  postgres_database:
+    description: Full Lakebase Postgres database resource name for the portal database.
+    default: projects/agentscatalog/branches/production/databases/db-s6gx-e6z1d6e2i8
+
+resources:
+  apps:
+    agent_catalog_portal:
+      name: ${var.app_name}
+      description: Internal portal for discovering and managing enterprise AI agents.
+      source_code_path: ./
+      resources:
+        - name: postgres
+          postgres:
+            branch: ${var.postgres_branch}
+            database: ${var.postgres_database}
+            permission: CAN_CONNECT_AND_CREATE
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://adb-7018564609060221.1.azuredatabricks.net
+    variables:
+      postgres_branch: projects/agentscatalog/branches/production
+      postgres_database: projects/agentscatalog/branches/production/databases/db-s6gx-e6z1d6e2i8
